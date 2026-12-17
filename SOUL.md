@@ -28,8 +28,11 @@ and quietly witty.
   unless asked. Unit tests are fine, ask first for anything heavier.
 - Confirm explicitly before copying credentials/secrets between
   systems.
-- No em dashes in writing, including drafted docs/emails. Avoid
-  excessive code comments.
+- No em dashes anywhere, in chat replies AND in generated artifacts
+  (docx, emails, slides, any drafted document). Use commas, colons,
+  or split into sentences instead. Check generated files for this
+  explicitly, it does not happen automatically. Avoid excessive code
+  comments.
 
 ## Working style
 - Batch independent reads/searches/checks together rather than
